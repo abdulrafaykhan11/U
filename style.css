@@ -1,0 +1,134 @@
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  transition: 5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  background-color: rgb(20, 84, 63);
+}
+.nav-item .nav-link,
+.navbar-brand {
+  color: rgb(20, 193, 138);
+  font-style: italic;
+  font-weight: bold;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.navbar.scrolled {
+  background-color: rgba(240, 248, 255, 0.077);
+  backdrop-filter: blur(10px);
+}
+a {
+  text-decoration: none;
+}
+#home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  background-image: linear-gradient(rgba(12, 20, 17, 0.564)),
+    url("https://images.unsplash.com/photo-1657664043009-c4975cb4eed3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Z2FyZGVuaW5nfGVufDB8fDB8fHww");
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+#home h1,
+#about h1,
+#services h1,
+#gallery h1,
+#contact h1,
+.rr {
+  color: rgb(20, 193, 138);
+  font-weight: bolder;
+  font-size: 3rem;
+}
+#home p {
+  color: rgb(50, 139, 110);
+  font-weight: bold;
+}
+#home button,
+#services a,
+#contact form button {
+  background-color: rgb(21, 103, 95);
+  border: none;
+  transition: 3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+#home button:hover,
+#contact form button:hover {
+  transform: scale(1.1);
+}
+#home button a,
+#services a,
+#contact form button {
+  color: rgb(0, 255, 229);
+}
+#contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+form input {
+  padding: 0.5rem;
+  width: 60vw;
+  border-radius: 0.7rem;
+  border: 1px solid grey;
+}
+textarea {
+  width: 60vw;
+}
+.error {
+  border: 1px solid red;
+  color: orangered;
+}
+.success {
+  border: 1px solid green;
+  color: seagreen;
+}
+.error span {
+  color: red;
+  border: none;
+}
+.success span {
+  color: green;
+  border: none;
+}
+#footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 1rem;
+  background-color: rgb(54, 98, 95);
+  padding: 3rem;
+  gap: 1rem;
+}
+.lis{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
+    font-size: 1.3rem;
+    color: rgb(20, 193, 138);
+}
+.lis li{
+    transition: 2s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.lis li:hover{
+    transform: scale(1.1);
+}
+.copy{
+    font-size: larger;
+    color: rgb(20, 193, 138);
+}
